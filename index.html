@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos Etec Darcy Pereira de Moraes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <header>
+        <h1>Cursos Técnicos - Etec Darcy Pereira de Moraes</h1>
+        <p>Itapetininga / SP</p>
+    </header>
+
+    <main>
+        <section id="informatica-internet">
+            <h2>Informática para Internet</h2>
+            <img src="info.jpg" alt="Curso: Informática para Internet">
+            <p>O técnico em Informática para Internet cria e mantém sites e aplicativos web, integrando design, banco de dados e programação para a internet.</p>
+            <button onclick="mostrarDetalhes('informatica')">Detalhes</button>
+            <div id="detalhes-informatica" class="detalhes">
+                <p><strong>Período:</strong> Tarde</p>
+                <p><strong>Duração:</strong> 3 anos </p>
+                <p><strong>Áreas de Atuação:</strong> Desenvolvimento Web, E-commerce, Marketing Digital, Suporte Técnico.</p>
+            </div>
+        </section>
+
+        <section id="desenvolvimento-sistemas">
+            <h2>Desenvolvimento de Sistemas</h2>
+            <img src="ads.jpg" alt="Curso: Desenvolvimento de Sistemas">
+            <p>O técnico em Desenvolvimento de Sistemas projeta, codifica e implementa sistemas computacionais, solucionando problemas e automatizando processos em diversas áreas.</p>
+            <button onclick="mostrarDetalhes('sistemas')">Detalhes</button>
+            <div id="detalhes-sistemas" class="detalhes">
+                <p><strong>Período:</strong> Noite</p>
+                <p><strong>Duração:</strong> 3 anos </p>
+                <p><strong>Áreas de Atuação:</strong> Programação, Análise de Sistemas, Banco de Dados, Qualidade de Software.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p> 2025 - Etec Darcy Pereira de Moraes </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
